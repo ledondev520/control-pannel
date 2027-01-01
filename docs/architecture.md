@@ -7,8 +7,8 @@ A multi-account hosting control panel for Ubuntu 24.04 servers.
 
 The layout and workflows follow the familiar hosting-panel design: a searchable tool tree in the admin panel; in the hosting panel, a home page of tool tiles with a General Information and Statistics column. The name, logo, icons and colours are our own, and the name and colours can be changed in the admin panel under Branding.
 
-> The earlier single-user panel (`server.js`, `modules/`, `public/`) is still in this folder and still runs as your
-> user service on 127.0.0.1:2083. The new panel lives in `agent/`, `web/`, `shared/`, `templates/`.
+> The earlier single-user panel (`server.js`, `modules/`, `public/`) is still in this folder and runs as your
+> user service on 127.0.0.1:2082 by default. The new panel lives in `agent/`, `web/`, `shared/`, `templates/`.
 
 ## Architecture
 

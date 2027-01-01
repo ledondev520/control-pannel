@@ -23,9 +23,9 @@ cd ~/control-pannel
 node server.js          # or: npm start
 ```
 
-Open **http://127.0.0.1:2083**. On first visit you create the admin account (username plus password).
+Open **http://127.0.0.1:2082**. The legacy panel uses 2082 by default so it can run beside the hosting panel, which listens on 2083. On first visit you create the admin account (username plus password).
 
-- Change the port or address with `CP_PORT=8080 CP_HOST=0.0.0.0 node server.js`. Only bind to a public address behind HTTPS (for example an nginx reverse proxy with certbot) or over a VPN or SSH tunnel: `ssh -L 2083:127.0.0.1:2083 you@server`.
+- Change the port or address with `CP_PORT=8080 CP_HOST=0.0.0.0 node server.js`. Only bind to a public address behind HTTPS (for example an nginx reverse proxy with certbot) or over a VPN or SSH tunnel: `ssh -L 2082:127.0.0.1:2082 you@server`.
 - **Locked out?** Set `"users": []` in `data/config.json` and restart; the next visit creates a new admin.
 
 ### Run it permanently (systemd user service)
